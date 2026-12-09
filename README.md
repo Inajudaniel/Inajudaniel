@@ -1,89 +1,159 @@
 <div align="center">
 
-<img src="assets/inaju-daniel.webp" alt="Inaju Daniel" width="170" height="170" style="border-radius:50%; object-fit:cover;" />
+<img src="assets/inaju-daniel.webp" alt="Inaju Daniel" width="180" style="border-radius:50%;" />
 
-# Hi, I'm Inaju Daniel 👋
+# INAJU DANIEL
+### AI Engineer · Python Developer · Software Builder
 
-### AI Engineer | Python Developer | Software Builder
+Building practical software, exploring intelligent systems, and learning by shipping real projects.
 
-I build practical digital solutions and explore how **Artificial Intelligence** can solve real-world problems. I enjoy learning by building, experimenting with new technologies, and turning ideas into useful applications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-inajudaniel-181717?style=for-the-badge&logo=github)](https://github.com/inajudaniel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://inajudaniel.github.io/myportfolio/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inajudaniel2050@gmail.com)
+<p>
+  <a href="https://github.com/inajudaniel"><img src="https://img.shields.io/badge/GitHub-inajudaniel-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://inajudaniel.github.io/myportfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:inajudaniel2050@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-- 🎯 Focused on growing as an **AI Engineer**.
-- 🐍 Working with Python and exploring AI-focused development.
-- 🛠️ Interested in building useful applications, automation, and intelligent tools.
-- 🌱 I value continuous learning, practical projects, and feedback.
-- 🤝 Open to learning opportunities, collaboration, and meaningful projects.
+I'm **Inaju Daniel Ifeanyi**, a developer with a degree in **Zoology** and a growing focus on **AI Engineering**. I enjoy solving practical problems through software, learning new technologies, and building applications that make everyday work easier.
 
-## 🧰 Tech Stack & Tools
+- 🤖 **Career focus:** AI Engineering and building useful AI-powered solutions.
+- 🐍 **Programming:** Python, with experience exploring Go and web technologies.
+- 🧩 **Building:** CLI applications, workflow tools, inventory systems, and web projects.
+- 🎓 **Learning:** Fellow of Learn2Earn, developing through hands-on software projects.
+- 🌱 **Growth mindset:** I value consistency, collaboration, teachability, and feedback.
+
+I’m interested in the engineering behind useful AI products: writing reliable software, working with data, integrating APIs and gradually deepening my knowledge of machine learning and generative AI.
+
+## 🧭 My AI Engineering Journey
+
+My path into technology is driven by curiosity and practical problem-solving. I’m building on my scientific background and software development experience while growing my skills in:
+
+- Python for automation, data handling, and AI development.
+- Machine learning and the foundations of intelligent systems.
+- Generative AI, large language models, and prompt engineering.
+- APIs and application development for connecting software systems.
+- Responsible testing, documentation, and evaluation of AI-assisted work.
+
+*I believe strong AI products need more than a model: they need thoughtful software engineering, reliable data, and careful evaluation.*
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Programming & Web**
+
+<img src="https://skillicons.dev/icons?i=python,go,html,css,js" alt="Python, Go, HTML, CSS and JavaScript" />
+
+**Databases & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,git,github,linux,vscode" alt="PostgreSQL, Git, GitHub, Linux and VS Code" />
 
 </div>
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 📦 [StockBizVault](https://github.com/inajudaniel/stockbizvault)
-An inventory management project focused on helping businesses organise products, track stock levels, and manage sales-related records.
 
-**Technologies:** Go · PostgreSQL · HTML · CSS · JavaScript
+An inventory management project designed to help businesses organise products, monitor stock levels, and manage sales-related records.
 
-### 🎓 [CampusFlow](https://github.com/inajudaniel/campus-flow_0240)
-A campus help-desk command-line application for managing support tickets, searching and filtering requests, adding notes, and generating reports.
+**Focus:** Inventory workflows and business operations.
 
-**Technologies:** Python · CLI
+</td>
+<td width="50%" valign="top">
 
-### 🧩 [The CodeCrafters](https://github.com/inajudaniel/the-codecrafters)
-A Go-based project from my software development work and learning journey.
+### 🎓 [CampusFlow](https://github.com/inajudaniel/campusflow)
 
-**Technology:** Go
+A Python command-line help desk system for creating and prioritising support tickets, assigning staff, tracking resolutions, and generating reports.
+
+**Focus:** Python, workflow logic, JSON persistence, and automated tests.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 [Marvels](https://github.com/inajudaniel/marvels)
-A conference registration website.
 
-**Technology:** HTML
+A conference registration website built to support event registration.
 
-> Explore my [GitHub repositories](https://github.com/inajudaniel?tab=repositories) to see more of my work.
+**Focus:** Web development and registration workflows.
 
-## 📈 GitHub Activity
+</td>
+<td width="50%" valign="top">
+
+### 🧮 [Inventory CLI Practice](https://github.com/inajudaniel/test.py)
+
+A command-line inventory management project using Python.
+
+**Focus:** Python fundamentals and command-line application development.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧑‍💻 [The CodeCrafters](https://github.com/inajudaniel/the-codecrafters)
+
+A Go learning and practice repository containing programming exercises.
+
+**Focus:** Go programming and problem-solving.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [More Projects](https://github.com/inajudaniel?tab=repositories)
+
+Explore my repositories for more experiments, exercises, and projects as I continue developing my engineering skills.
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=inajudaniel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=inajudaniel&layout=compact&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=inajudaniel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Inaju Daniel's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inajudaniel&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=inajudaniel&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=inajudaniel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-## 📫 Let's Connect
+## 🐍 Contribution Activity
 
-- **Portfolio:** https://inajudaniel.github.io/myportfolio/
-- **GitHub:** https://github.com/inajudaniel
-- **Email:** inajudaniel2050@gmail.com
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/inajudaniel/inajudaniel/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+## 🤝 Open To
+
+- AI and software engineering opportunities.
+- Internships and project-based learning.
+- Collaborating on useful software and AI projects.
+- Mentorship, feedback, and developer communities.
+
+## 📬 Let's Connect
+
+- **Email:** [inajudaniel2050@gmail.com](mailto:inajudaniel2050@gmail.com)
+- **Portfolio:** [inajudaniel.github.io/myportfolio](https://inajudaniel.github.io/myportfolio/)
+- **GitHub:** [github.com/inajudaniel](https://github.com/inajudaniel)
 
 ---
 
 <div align="center">
 
-*“Build with purpose. Learn continuously. Improve every day.”*
+**Build with purpose · Learn continuously · Create impact**
 
 </div>

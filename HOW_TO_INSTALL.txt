@@ -1,21 +1,33 @@
-# Inaju Daniel — GitHub Profile Files
+INaju Daniel — GitHub Profile Setup
 
-This folder contains:
-- `README.md` — your GitHub profile introduction and project showcase.
-- `assets/inaju-daniel.webp` — the profile photo you supplied, used in the README.
+CONTENTS
+- README.md: profile page content, with your supplied photo and project showcase.
+- assets/inaju-daniel.webp: your profile photo.
+- .github/workflows/snake.yml: GitHub Action to generate the contribution snake animation.
 
-## Publish it to your GitHub profile
-
+INSTALL
 1. Open https://github.com/new
-2. Create a **public** repository named exactly `inajudaniel`.
-3. Add a README if GitHub asks, then create the repository.
-4. Upload `README.md` and the complete `assets` folder (keep the folder structure).
-5. Commit the changes. GitHub displays this README on https://github.com/inajudaniel.
+2. Create a PUBLIC repository named exactly: inajudaniel
+   This must match your GitHub username.
+3. If the repository already exists, open it instead of creating a duplicate.
+4. Extract this ZIP.
+5. Upload README.md, the assets folder, and the .github folder while preserving their folder structure.
+6. Commit the changes to the main branch.
+7. Open the repository's Actions tab and enable GitHub Actions if prompted.
+8. Run "Generate contribution snake" once using Run workflow. The workflow will publish an output branch.
+9. The snake image may take a short time to appear. The workflow also runs daily.
 
-If a repository named `inajudaniel` already exists, open it and add/replace these files instead of creating another one.
+PINNED REPOSITORIES
+To make the profile resemble the sample more closely, visit your GitHub profile, choose Customize your pins, and pin up to six repositories. Suggested choices:
+- stockbizvault (if this is the correct public repository)
+- campusflow
+- marvels
+- test.py
+- the-codecrafters
+- another project you are proud of
 
-## Notes
-- The README references projects already identified from your portfolio and public GitHub profile.
-- The StockBizVault link is taken from your portfolio. If its repository URL differs, update that link in `README.md`.
-- GitHub README files support Markdown and HTML for presentation, but not custom CSS or JavaScript.
-- The stats and streak panels are served by third-party services and may occasionally be unavailable.
+ACCURACY NOTES
+- This profile README uses your supplied portrait and details already available from your portfolio and public repositories.
+- AI Engineering is presented as your career focus and learning direction; do not claim specific ML frameworks or production AI experience unless you have actually used them.
+- The contribution snake requires GitHub Actions to run. If it does not show immediately, check the Actions tab and output branch.
+- The GitHub statistics cards are provided by third-party services and can occasionally be unavailable.
