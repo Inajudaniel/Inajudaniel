@@ -1,0 +1,21 @@
+# Inaju Daniel — GitHub Profile Files
+
+This folder contains:
+- `README.md` — your GitHub profile introduction and project showcase.
+- `assets/inaju-daniel.webp` — the profile photo you supplied, used in the README.
+
+## Publish it to your GitHub profile
+
+1. Open https://github.com/new
+2. Create a **public** repository named exactly `inajudaniel`.
+3. Add a README if GitHub asks, then create the repository.
+4. Upload `README.md` and the complete `assets` folder (keep the folder structure).
+5. Commit the changes. GitHub displays this README on https://github.com/inajudaniel.
+
+If a repository named `inajudaniel` already exists, open it and add/replace these files instead of creating another one.
+
+## Notes
+- The README references projects already identified from your portfolio and public GitHub profile.
+- The StockBizVault link is taken from your portfolio. If its repository URL differs, update that link in `README.md`.
+- GitHub README files support Markdown and HTML for presentation, but not custom CSS or JavaScript.
+- The stats and streak panels are served by third-party services and may occasionally be unavailable.
